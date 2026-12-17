@@ -1,0 +1,1 @@
+# 10.hafta-ayr-k-matematik-devi
